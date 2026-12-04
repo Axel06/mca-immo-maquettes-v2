@@ -70,15 +70,18 @@ h1,h2,h3{font-weight:700;line-height:1.08;letter-spacing:-.025em}
 .hero p{font-size:1.1rem;max-width:40ch;margin-bottom:2rem}
 .hero p b{font-weight:700}
 
-/* tuiles qui chevauchent */
-.tuiles{position:relative;z-index:3;margin-top:-120px}
-.tuiles .grille{display:grid;grid-template-columns:repeat(4,1fr);gap:1.3rem}
-.tuile{border-radius:14px;padding:1.4rem 1.4rem 1.3rem;min-height:190px;display:flex;flex-direction:column;text-decoration:none;transition:transform .25s}
-.tuile:hover{transform:translateY(-6px)}
-.tuile:nth-child(1){background:var(--ciel)}.tuile:nth-child(2){background:var(--rose)}.tuile:nth-child(3){background:var(--lilas)}.tuile:nth-child(4){background:var(--miel)}
-.tuile small{font-size:.95rem}
-.tuile b{font-size:1.45rem;line-height:1.1;letter-spacing:-.02em}
-.tuile .rond-fleche{margin-top:auto}
+/* question projet */
+.projets{position:relative;z-index:3;margin-top:-80px}
+.boite-projet{background:#fff;border-radius:18px;box-shadow:0 30px 60px -30px rgba(0,0,0,.35);padding:1.6rem 2rem;display:flex;align-items:center;gap:2rem;flex-wrap:wrap}
+.boite-projet .question{font-size:clamp(2.4rem,3.6vw,3.2rem);flex:none}
+.pastilles{display:flex;flex-wrap:wrap;gap:.7rem;flex:1;justify-content:flex-end}
+.pastilles button{display:inline-flex;align-items:center;gap:.55rem;font:inherit;font-weight:700;font-size:1.05rem;padding:.95rem 1.4rem;border-radius:999px;border:2px solid var(--noir);background:#fff;color:var(--noir);cursor:pointer;transition:background .2s,color .2s,transform .2s}
+.pastilles button svg{width:20px;height:20px}
+.pastilles button:nth-child(1):hover{background:var(--ciel)}.pastilles button:nth-child(2):hover{background:var(--rose)}.pastilles button:nth-child(3):hover{background:var(--lilas)}.pastilles button:nth-child(4):hover{background:var(--miel)}
+.pastilles button:hover{transform:translateY(-3px)}
+.pastilles button[aria-pressed=true]{background:var(--noir);color:#fff}
+.simu .projet-choisi{display:inline-block;margin-bottom:.8rem;font-size:.9rem;font-weight:700;background:#fff;border-radius:999px;padding:.3rem .8rem}
+.simu .projet-choisi:empty{display:none}
 
 /* taux du mois */
 section{padding:6rem 0}
@@ -209,8 +212,9 @@ footer.pied .et{color:var(--jaune)}
   .hero .photo{border-bottom-left-radius:200px}
   .hero .texte{padding:2rem 0 0;max-width:none}
   .hero{margin-top:-90px;padding-top:0}
-  .tuiles{margin-top:2rem}
-  .tuiles .grille{grid-template-columns:1fr 1fr}
+  .projets{margin-top:2rem}
+  .boite-projet{flex-direction:column;align-items:flex-start;gap:1rem}
+  .pastilles{justify-content:flex-start}
   .simu,.pourvous .grille,.local .grille,.contact .boite{grid-template-columns:1fr}
   .bandeau-chiffres{grid-template-columns:1fr;margin-top:2rem}
   .rejoindre .grille,.actus .liste{grid-template-columns:1fr}
@@ -222,8 +226,8 @@ footer.pied .et{color:var(--jaune)}
   .logo img{height:34px}
   .logo .devise{display:none}
   .hero .photo{height:340px;border-bottom-left-radius:140px}
-  .tuiles .grille{grid-template-columns:1fr}
-  .tuile{min-height:150px}
+  .boite-projet{padding:1.3rem}
+  .pastilles button{padding:.75rem 1.1rem;font-size:.97rem}
   section{padding:4.2rem 0}
   .rail{gap:2rem}
   .simu .gauche,.simu .droite{padding:1.7rem 1.4rem}
@@ -273,12 +277,17 @@ footer.pied .et{color:var(--jaune)}
   </div>
 </section>
 
-<div class="tuiles">
-  <div class="wrap grille">
-    <a class="tuile reveal" href="#"><small>Enfin chez vous avec le</small><b>crédit immobilier</b><span class="rond-fleche"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
-    <a class="tuile reveal" href="#"><small>Payer moins grâce au</small><b>rachat de crédits</b><span class="rond-fleche"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
-    <a class="tuile reveal" href="#"><small>Trouver la perle rare avec la</small><b>recherche de biens</b><span class="rond-fleche"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
-    <a class="tuile reveal" href="#"><small>Faire grandir votre patrimoine</small><b>défiscalisation</b><span class="rond-fleche"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+<div class="projets">
+  <div class="wrap">
+    <div class="boite-projet reveal">
+      <p class="question main">Quel est votre projet ?</p>
+      <div class="pastilles">
+        <button type="button" data-preset="220000,25,Acheter"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/></svg>Acheter</button>
+        <button type="button" data-preset="120000,15,Renégocier"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h13l-3-3M20 17H7l3 3"/></svg>Renégocier</button>
+        <button type="button" data-preset="250000,25,Trouver un bien"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>Trouver un bien</button>
+        <button type="button" data-preset="150000,20,Investir"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg>Investir</button>
+      </div>
+    </div>
   </div>
 </div>
 
@@ -310,6 +319,7 @@ footer.pied .et{color:var(--jaune)}
       </div>
       <div class="droite">
         <span class="sticker">gratuit !</span>
+        <span class="projet-choisi" id="projetChoisi"></span>
         <small>Votre mensualité</small>
         <div class="mensu"><span data-mensu></span><i>/ mois</i></div>
         <p class="interets">dont <strong data-cout></strong> d'intérêts sur toute la durée</p>
@@ -456,6 +466,22 @@ footer.pied .et{color:var(--jaune)}
     r.textContent = d === 0 ? 'Vous êtes à Mouy : notre cabinet est à deux pas !'
       : d !== undefined ? v + ', à environ ' + d + ' km du cabinet : nous vous recevons à Mouy ou nous échangeons à distance.'
       : 'Nous accompagnons les particuliers dans tout le département de l\'Oise : appelez-nous au 06 40 11 44 81.';
+  });
+})();
+/* question « votre projet » : préremplit le simulateur */
+(function () {
+  var bloc = document.querySelector('[data-calc]'), etiquette = document.getElementById('projetChoisi');
+  var boutons = [].slice.call(document.querySelectorAll('[data-preset]'));
+  boutons.forEach(function (b) {
+    b.addEventListener('click', function () {
+      var v = b.getAttribute('data-preset').split(',');
+      boutons.forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+      var m = bloc.querySelector('[name=montant]'), d = bloc.querySelector('[name=duree]');
+      m.value = v[0]; d.value = v[1];
+      m.dispatchEvent(new Event('input'));
+      etiquette.textContent = 'Votre projet : ' + v[2];
+      document.getElementById('simulation').scrollIntoView({ behavior: 'smooth' });
+    });
   });
 })();
 </script>
