@@ -15,7 +15,7 @@ Trois maquettes HTML autonomes, créées le 4 décembre 2026, après le retour d
 - `index.html` : page de choix avec les trois aperçus.
 - `maquette-1-douceur.html` : fond lin, grande photo arrondie avec le simulateur posé dessus, services en tuiles pastel, chiffres clés, parcours, cabinet et secteur, avis, contact. Police DM Sans.
 - `maquette-2-serenite.html` : DM Sans et écriture manuscrite (Just Another Hand), bandeau « Quel est votre projet ? » relié au simulateur, taux du mois en grands chiffres, simulateur à grande mensualité, engagements, carte du secteur, témoignages, actualités, contact.
-- `maquette-3-horizon.html` : même univers que la 2, mise en page centrée : photo en arche avec simulateur posé dessus, services en panneaux qui s'ouvrent, chiffres géants, expertise en 4 temps, taux en étiquettes, équipe, avis un par un, contact.
+- `maquette-3-fraicheur.html` : même structure que la 2, en vert sauge et bleu ciel, avec les photos du cabinet (signature du dossier, clés).
 
 Paramètres d'adresse : `?nobar=1` masque la barre jaune (captures), `?static=1` affiche tout sans animation.
 
