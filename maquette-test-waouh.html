@@ -70,22 +70,23 @@ h1,h2,h3{font-weight:700;line-height:1.08;letter-spacing:-.025em}
 .hero p{font-size:1.1rem;max-width:40ch;margin-bottom:2rem}
 .hero p b{font-weight:700}
 
-/* bandeau jaune : votre projet */
+/* bandeau doux : votre projet */
 .projets{position:relative;z-index:3;margin-top:-90px}
-.bande-projet{background:#ffc94a;border-radius:22px;box-shadow:0 30px 60px -30px rgba(0,0,0,.35);padding:2rem 2.2rem;display:grid;grid-template-columns:.7fr 1.6fr;gap:2rem;align-items:center}
-.bande-projet .question{font-size:clamp(2.8rem,4.2vw,3.8rem);color:var(--noir);line-height:.85}
-.bande-projet .sous{font-weight:600;margin-top:.6rem}
-.services-p{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
-.services-p button{all:unset;box-sizing:border-box;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:1rem;background:#fff;border-radius:14px;padding:1rem 1.1rem;transition:transform .2s,box-shadow .2s}
-.services-p button:hover{transform:translateY(-3px);box-shadow:0 16px 30px -18px rgba(0,0,0,.45)}
-.services-p button:focus-visible{outline:3px solid var(--noir);outline-offset:3px}
-.services-p b{display:block;font-size:1.15rem;letter-spacing:-.02em}
-.services-p small{display:block;font-size:.86rem;color:var(--gris);line-height:1.4;margin-top:.15rem}
-.services-p i{flex:none;display:grid;place-items:center;width:44px;height:32px;border-radius:999px;background:var(--noir);color:#fff}
-.services-p i svg{width:17px;height:17px}
-.services-p button[aria-pressed=true]{background:var(--noir)}
-.services-p button[aria-pressed=true] b,.services-p button[aria-pressed=true] small{color:#fff}
-.services-p button[aria-pressed=true] i{background:var(--jaune);color:var(--noir)}
+.bande-projet{background:#fdf4df;border:1px solid #f3e2b8;border-radius:22px;box-shadow:0 30px 60px -36px rgba(120,90,20,.4);padding:1.6rem 1.4rem 1.4rem;text-align:center}
+.bande-projet .question{font-size:clamp(2.4rem,3.6vw,3.2rem);color:var(--ocre);margin-bottom:1rem}
+.services-p{display:grid;grid-template-columns:repeat(4,1fr)}
+.services-p button{all:unset;box-sizing:border-box;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:.45rem;padding:.6rem 1.2rem 1rem;border-radius:16px;transition:background .25s}
+.services-p button+button{border-left:1px dashed #e6cf98}
+.services-p button:hover{background:#fff}
+.services-p button:focus-visible{outline:3px solid var(--ocre);outline-offset:2px}
+.pico{width:54px;height:54px;border-radius:50%;background:#fff;display:grid;place-items:center;color:var(--ocre);box-shadow:0 6px 14px -8px rgba(120,90,20,.5);transition:background .25s,color .25s}
+.pico svg{width:24px;height:24px}
+.services-p button:hover .pico{background:#ffe3a1}
+.services-p b{font-size:1.15rem;letter-spacing:-.02em;margin-top:.2rem}
+.services-p small{font-size:.87rem;color:var(--gris);line-height:1.45;max-width:26ch}
+.services-p u{font-size:.88rem;font-weight:700;color:var(--ocre);text-underline-offset:3px;margin-top:.2rem}
+.services-p button[aria-pressed=true]{background:#fff}
+.services-p button[aria-pressed=true] .pico{background:var(--ocre);color:#fff}
 .simu .projet-choisi{display:inline-block;margin-bottom:.8rem;font-size:.9rem;font-weight:700;background:#fff;border-radius:999px;padding:.3rem .8rem}
 .simu .projet-choisi:empty{display:none}
 
@@ -220,7 +221,8 @@ footer.pied .et{color:var(--jaune)}
   .hero .texte{padding:2rem 0 0;max-width:none}
   .hero{margin-top:-90px;padding-top:0}
   .projets{margin-top:2rem}
-  .bande-projet{grid-template-columns:1fr;gap:1.2rem}
+  .services-p{grid-template-columns:1fr 1fr;row-gap:.6rem}
+  .services-p button:nth-child(3){border-left:0}
   .simu,.pourvous .grille,.local .grille,.contact .boite{grid-template-columns:1fr}
   .bandeau-chiffres{grid-template-columns:1fr;margin-top:2rem}
   .rejoindre .grille,.actus .liste{grid-template-columns:1fr}
@@ -232,8 +234,9 @@ footer.pied .et{color:var(--jaune)}
   .logo img{height:34px}
   .logo .devise{display:none}
   .hero .photo{height:340px;border-bottom-left-radius:140px}
-  .bande-projet{padding:1.4rem 1.2rem;border-radius:18px}
-  .services-p{grid-template-columns:1fr}
+  .bande-projet{padding:1.4rem .8rem 1rem;border-radius:18px}
+  .services-p button{padding:.6rem .5rem .9rem}
+  .services-p small{display:none}
   section{padding:4.2rem 0}
   .rail{gap:2rem}
   .simu .gauche,.simu .droite{padding:1.7rem 1.4rem}
@@ -286,12 +289,12 @@ footer.pied .et{color:var(--jaune)}
 <div class="projets">
   <div class="wrap">
     <div class="bande-projet reveal">
-      <div class="gauche-p"><p class="question main">Quel est votre projet ?</p><p class="sous">Choisissez, nous estimons votre mensualité.</p></div>
+      <p class="question main">Quel est votre projet ?</p>
       <div class="services-p">
-        <button type="button" data-preset="220000,25,Crédit immobilier"><span><b>Crédit immobilier</b><small>Un premier achat ? Un investissement locatif ? Nous trouvons la meilleure solution de financement.</small></span><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></button>
-        <button type="button" data-preset="120000,15,Rachat de crédits"><span><b>Rachat de crédits</b><small>Vous avez acheté il y a quelques années et souhaitez profiter de la baisse des taux ?</small></span><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></button>
-        <button type="button" data-preset="250000,25,Recherche de biens"><span><b>Recherche de biens</b><small>Achat ou location : notre équipe vous aide à trouver le bien idéal.</small></span><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></button>
-        <button type="button" data-preset="150000,20,Défiscalisation"><span><b>Défiscalisation</b><small>Une expertise en défiscalisation immobilière, en plus du prêt immobilier.</small></span><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></button>
+        <button type="button" data-preset="220000,25,Crédit immobilier"><span class="pico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></span><b>Crédit immobilier</b><small>Un premier achat ? Un investissement locatif ? Nous trouvons la meilleure solution de financement.</small><u>Estimer →</u></button>
+        <button type="button" data-preset="120000,15,Rachat de crédits"><span class="pico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h13l-3-3M20 17H7l3 3"/></svg></span><b>Rachat de crédits</b><small>Vous avez acheté il y a quelques années et souhaitez profiter de la baisse des taux ?</small><u>Estimer →</u></button>
+        <button type="button" data-preset="250000,25,Recherche de biens"><span class="pico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></span><b>Recherche de biens</b><small>Achat ou location : notre équipe vous aide à trouver le bien idéal.</small><u>Estimer →</u></button>
+        <button type="button" data-preset="150000,20,Défiscalisation"><span class="pico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg></span><b>Défiscalisation</b><small>Une expertise en défiscalisation immobilière, en plus du prêt immobilier.</small><u>Estimer →</u></button>
       </div>
     </div>
   </div>
