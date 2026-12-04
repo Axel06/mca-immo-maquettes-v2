@@ -15,7 +15,7 @@ Trois maquettes HTML autonomes, créées le 4 décembre 2026, après le retour d
 - `index.html` : page de choix avec les trois aperçus.
 - `maquette-1-douceur.html` : fond lin, grande photo arrondie avec le simulateur posé dessus, services en tuiles pastel, chiffres clés, parcours, cabinet et secteur, avis, contact. Police DM Sans.
 - `maquette-2-serenite.html` : DM Sans et écriture manuscrite (Just Another Hand), bandeau « Quel est votre projet ? » relié au simulateur, taux du mois en grands chiffres, simulateur à grande mensualité, engagements, carte du secteur, témoignages, actualités, contact.
-- `maquette-3-simulation-douce.html` : structure de la maquette 2 « Simulation » de la première série (simulateur à côté du titre, parcours en 4 étapes, assurance emprunteur, services en accordéon, secteur, avis avec barres, contact), en couleurs douces et écriture manuscrite, avec les taux du mois en grands chiffres.
+- `maquette-3-pastel.html` : structure de la maquette 2 de la première série (simulateur à côté du titre, parcours en 4 étapes, assurance emprunteur, services en accordéon, secteur, avis avec barres, contact), en couleurs douces et écriture manuscrite, avec les taux du mois en grands chiffres.
 
 Paramètres d'adresse : `?nobar=1` masque la barre jaune (captures), `?static=1` affiche tout sans animation.
 
