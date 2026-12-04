@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maquette 3, Cocon · MCA Immo, courtier en prêt immobilier dans l'Oise</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="author" content="Axel Caron">
+<meta name="copyright" content="Maquettes (c) Axel Caron 2026. Proposition non contractuelle. Textes et photos de l'équipe : MCA Immo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&family=Nunito:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/barre.css">
+<style>
+:root{--navy:#0a2c4e;--encre:#22262b;--gris:#5f625f;--jaune:#ffb600;--jaune-doux:#fff0c7;--creme:#fbf6ee;--peche:#f8e0d0;--sauge:#dfe9dc;--sauge-f:#3f6b4b;--ligne:#ece4d6}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Figtree',system-ui,sans-serif;background:var(--creme);color:var(--encre);line-height:1.6;font-size:17px;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-weight:800;line-height:1.08;letter-spacing:-.02em;color:var(--navy)}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;padding:.95rem 1.55rem;border-radius:16px;font:inherit;font-weight:700;text-decoration:none;border:0;cursor:pointer;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--navy);outline-offset:3px}
+.btn-navy{background:var(--navy);color:#fff}
+.btn-jaune{background:var(--jaune);color:var(--navy)}
+.btn-sauge{background:var(--sauge);color:var(--navy)}
+.btn svg{width:18px;height:18px}
+.reveal{opacity:0;transform:translateY(20px);transition:opacity .7s,transform .7s}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.pastille{display:inline-flex;align-items:center;gap:.45rem;font-size:.85rem;font-weight:700;color:var(--sauge-f);background:var(--sauge);padding:.35rem .85rem;border-radius:999px}
+
+/* en-tete */
+.entete{position:sticky;top:0;z-index:40;background:rgba(251,246,238,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.entete .wrap{display:flex;align-items:center;justify-content:space-between;gap:1.4rem;height:82px}
+.logo img{height:42px;width:auto}
+.nav{margin-left:auto}
+.nav ul{list-style:none;display:flex;gap:.3rem}
+.nav a{display:block;text-decoration:none;font-weight:600;padding:.5rem .85rem;border-radius:12px;transition:background .2s}
+.nav a:hover{background:#fff}
+.entete .tel{display:inline-flex;align-items:center;gap:.5rem;background:#fff;border-radius:14px;padding:.6rem 1rem;font-weight:700;text-decoration:none;white-space:nowrap;box-shadow:0 6px 16px -10px rgba(10,44,78,.3)}
+.entete .tel svg{width:17px;height:17px;color:var(--sauge-f)}
+.burger{display:none;background:#fff;border:0;border-radius:12px;padding:.6rem .95rem;font:inherit;font-weight:700;color:var(--navy);cursor:pointer}
+@media(max-width:1000px){
+  .burger{display:inline-block}
+  .nav{position:absolute;left:0;right:0;top:100%;background:var(--creme);padding:.8rem 20px 1.2rem;display:none;border-bottom:1px solid var(--ligne)}
+  .nav.open{display:block}
+  .nav ul{flex-direction:column}
+}
+
+/* hero */
+.hero{padding:1.5rem 0 5rem}
+.hero .grille{display:grid;grid-template-columns:.95fr 1.05fr;gap:3rem;align-items:stretch}
+.hero .photo{position:relative;border-radius:32px;overflow:hidden;min-height:640px}
+.hero .photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:35% center}
+.hero .badge{position:absolute;left:18px;bottom:18px;right:18px;background:rgba(255,255,255,.95);border-radius:20px;padding:1rem 1.1rem;display:flex;align-items:center;gap:.9rem}
+.hero .badge .tetes{display:flex;flex:none}
+.hero .badge .tetes img{position:static;width:50px;height:50px;border-radius:50%;object-fit:cover;border:3px solid #fff}
+.hero .badge .tetes img+img{margin-left:-14px}
+.hero .badge b{color:var(--navy);display:block}
+.hero .badge span{font-size:.9rem;color:var(--gris)}
+.hero .droite{display:flex;flex-direction:column;justify-content:center}
+.hero h1{font-size:clamp(2.4rem,4.6vw,3.9rem);margin:1rem 0 .9rem}
+.hero h1 mark{background:none;color:inherit;position:relative;white-space:nowrap}
+.hero h1 mark::after{content:"";position:absolute;left:-2%;right:-2%;bottom:.06em;height:.32em;background:var(--jaune);opacity:.45;border-radius:6px;z-index:-1}
+.hero h1 mark{z-index:0;display:inline-block}
+.hero .lead{color:var(--gris);font-size:1.1rem;max-width:48ch;margin-bottom:1.6rem}
+
+.simu{background:#fff;border-radius:28px;padding:1.6rem;box-shadow:0 30px 60px -40px rgba(10,44,78,.5)}
+.simu .q{font-weight:700;color:var(--navy);margin-bottom:.7rem}
+.choix{display:flex;flex-wrap:wrap;gap:.45rem;margin-bottom:1.3rem}
+.choix button{font:inherit;font-weight:600;font-size:.92rem;border:1.5px solid var(--ligne);background:var(--creme);color:var(--navy);border-radius:999px;padding:.5rem .95rem;cursor:pointer;transition:background .2s,border-color .2s}
+.choix button[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+.simu .corps{display:grid;grid-template-columns:1.25fr 1fr;gap:1.6rem;align-items:center}
+.simu label{display:block;font-size:.9rem;color:var(--gris);margin-bottom:1rem}
+.simu label span{float:right;font-weight:700;color:var(--navy)}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:10px;border-radius:10px;margin-top:.6rem;background:linear-gradient(90deg,var(--sauge-f) var(--rempli,50%),var(--sauge) var(--rempli,50%));cursor:pointer}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:26px;height:26px;border-radius:50%;background:#fff;border:3px solid var(--navy);box-shadow:0 3px 8px rgba(10,44,78,.25)}
+input[type=range]::-moz-range-thumb{width:20px;height:20px;border-radius:50%;background:#fff;border:3px solid var(--navy)}
+.donut{--part:70%;position:relative;width:100%;max-width:210px;aspect-ratio:1;margin-inline:auto;border-radius:50%;background:conic-gradient(var(--sauge-f) 0 var(--part),var(--jaune) var(--part) 100%)}
+.donut::before{content:"";position:absolute;inset:16%;border-radius:50%;background:#fff}
+.donut .centre{position:absolute;inset:0;display:grid;place-content:center;text-align:center}
+.donut small{font-size:.78rem;color:var(--gris)}
+.donut b{font-size:1.85rem;color:var(--navy);letter-spacing:-.03em;line-height:1.1;white-space:nowrap}
+.legende{display:grid;gap:.3rem;font-size:.85rem;margin-top:.9rem}
+.legende div{display:flex;justify-content:space-between;gap:.6rem;color:var(--gris)}
+.legende i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:.4rem}
+.legende strong{color:var(--navy)}
+.simu .bas{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin-top:1.1rem;padding-top:1.1rem;border-top:1px solid var(--ligne)}
+.simu .mention{font-size:.78rem;color:var(--gris);max-width:30ch}
+
+/* pourquoi */
+.pourquoi{background:var(--peche);border-radius:32px;padding:3rem;display:grid;grid-template-columns:1fr 1fr 1fr;gap:2rem}
+.pourquoi h3{font-size:1.2rem;margin:.9rem 0 .35rem}
+.pourquoi p{color:#5b4f47;font-size:.97rem}
+.pourquoi .ico{width:52px;height:52px;border-radius:16px;background:#fff;display:grid;place-items:center}
+.pourquoi .ico svg{width:26px;height:26px;color:var(--navy)}
+
+section{padding:5.5rem 0}
+.tete{display:flex;justify-content:space-between;align-items:end;gap:2rem;flex-wrap:wrap;margin-bottom:2.6rem}
+.tete h2{font-size:clamp(2rem,3.8vw,3rem);max-width:17ch;margin-top:.8rem}
+.tete p{color:var(--gris);max-width:44ch}
+
+/* services en liste */
+.services .grille{display:grid;grid-template-columns:1.2fr .8fr;gap:2.5rem;align-items:start}
+.ligne-serv{display:grid;grid-template-columns:auto 1fr auto;gap:1.2rem;align-items:center;background:#fff;border-radius:22px;padding:1.3rem 1.4rem;text-decoration:none;margin-bottom:.8rem;transition:transform .2s,box-shadow .2s}
+.ligne-serv:hover{transform:translateX(4px);box-shadow:0 18px 34px -26px rgba(10,44,78,.5)}
+.ligne-serv .ico{width:56px;height:56px;border-radius:18px;display:grid;place-items:center}
+.ligne-serv:nth-child(1) .ico{background:var(--jaune-doux)}.ligne-serv:nth-child(2) .ico{background:var(--sauge)}.ligne-serv:nth-child(3) .ico{background:var(--peche)}.ligne-serv:nth-child(4) .ico{background:#e3ecf6}
+.ligne-serv .ico svg{width:26px;height:26px;color:var(--navy)}
+.ligne-serv h3{font-size:1.25rem;margin-bottom:.15rem}
+.ligne-serv p{color:var(--gris);font-size:.95rem}
+.ligne-serv .fl{width:40px;height:40px;border-radius:50%;border:1.5px solid var(--ligne);display:grid;place-items:center}
+.services .photo{border-radius:28px;overflow:hidden;position:sticky;top:100px}
+.services .photo img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:80% center}
+.services .photo figcaption{background:#fff;padding:1rem 1.2rem;font-size:.92rem;color:var(--gris)}
+.services .photo figcaption b{color:var(--navy)}
+
+/* parcours en cartes */
+.parcours{background:#fff}
+.cartes-etapes{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.carte-etape{border-radius:24px;padding:1.6rem 1.4rem;background:var(--creme);position:relative;overflow:hidden;min-height:230px}
+.carte-etape .n{font-size:4.5rem;font-weight:800;line-height:1;color:#b9d1b3;letter-spacing:-.05em}
+.carte-etape:nth-child(2) .n{color:#f0bf9f}.carte-etape:nth-child(3) .n{color:#ffd36b}.carte-etape:nth-child(4) .n{color:#b7cde6}
+.carte-etape h3{font-size:1.2rem;margin:.6rem 0 .35rem}
+.carte-etape p{color:var(--gris);font-size:.95rem}
+.assurance{margin-top:1.4rem;background:var(--sauge);border-radius:22px;padding:1.3rem 1.5rem;display:flex;gap:1.1rem;align-items:center;flex-wrap:wrap}
+.assurance p{flex:1 1 320px;color:#33423a}
+.assurance b{color:var(--navy)}
+
+/* equipe */
+.equipe .grille{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}
+.portraits{display:grid;grid-template-columns:1fr 1fr;gap:1rem;align-items:end}
+.portraits figure{border-radius:26px;overflow:hidden;background:#fff}
+.portraits figure:nth-child(2){margin-bottom:2.5rem}
+.portraits img{width:100%;aspect-ratio:3/3.6;object-fit:cover;object-position:center 20%}
+.portraits figcaption{padding:.8rem 1rem 1rem}
+.portraits b{display:block;color:var(--navy)}
+.portraits span{font-size:.9rem;color:var(--gris)}
+.equipe p.txt{color:var(--gris);margin:1rem 0 1.4rem}
+.faits{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-bottom:1.6rem}
+.faits div{background:#fff;border-radius:18px;padding:1rem}
+.faits b{display:block;font-size:1.8rem;color:var(--navy);line-height:1.1;letter-spacing:-.03em}
+.faits span{font-size:.87rem;color:var(--gris)}
+.secteur{display:flex;flex-wrap:wrap;gap:.45rem;align-items:center;font-size:.9rem;color:var(--gris);margin-bottom:1.6rem}
+.secteur span{background:#fff;border-radius:999px;padding:.3rem .8rem;color:var(--encre)}
+
+/* avis */
+.avis{padding-top:0}
+.defile{display:flex;gap:1rem;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:1rem}
+.carte-avis{flex:0 0 min(360px,86%);scroll-snap-align:start;background:#fff;border-radius:24px;padding:1.6rem;display:flex;flex-direction:column;gap:.8rem}
+.carte-avis .etoiles{color:#d39600;letter-spacing:2px}
+.carte-avis footer{margin-top:auto;display:flex;align-items:center;gap:.6rem;font-size:.9rem;color:var(--gris)}
+.carte-avis footer i{width:36px;height:36px;border-radius:50%;background:var(--sauge);display:grid;place-items:center;font-style:normal;font-weight:800;color:var(--sauge-f)}
+.carte-avis footer b{color:var(--navy);display:block}
+.note-line{display:flex;align-items:center;gap:.8rem;flex-wrap:wrap}
+.note-line b{font-size:3rem;color:var(--navy);line-height:1}
+.note-line .etoiles{color:#d39600;letter-spacing:2px;font-size:1.2rem}
+
+/* contact */
+.contact{padding-top:0}
+.contact .boite{background:var(--sauge);border-radius:32px;padding:3rem;display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}
+.contact h2{font-size:clamp(2rem,3.8vw,3rem);margin-bottom:1rem}
+.contact p{color:#33423a}
+.contact .coord{display:grid;gap:.7rem;margin-top:1.4rem;font-size:.97rem}
+.contact .coord div{display:flex;gap:.7rem;align-items:flex-start}
+.contact .coord svg{width:20px;height:20px;color:var(--sauge-f);flex:none;margin-top:3px}
+.contact form{background:#fff;border-radius:24px;padding:1.7rem;display:grid;gap:.9rem}
+.contact label{display:grid;gap:.3rem;font-size:.87rem;font-weight:600;color:var(--gris)}
+.contact input,.contact select{font:inherit;padding:.85rem .95rem;border:1.5px solid var(--ligne);border-radius:14px;background:var(--creme);width:100%;color:var(--encre)}
+.contact .deux{display:grid;grid-template-columns:1fr 1fr;gap:.9rem}
+.merci{background:var(--jaune-doux);border-radius:12px;padding:.8rem 1rem;font-weight:600}
+
+footer.pied{padding:1rem 0 3rem;font-size:.9rem;color:var(--gris)}
+footer.pied .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap}
+footer.pied img{height:30px;width:auto}
+footer.pied nav{display:flex;gap:1.2rem;flex-wrap:wrap}
+footer.pied a{text-decoration:none}
+
+@media(max-width:1080px){
+  .hero .grille,.services .grille,.equipe .grille,.contact .boite{grid-template-columns:1fr}
+  .hero .photo{min-height:420px}
+  .cartes-etapes{grid-template-columns:1fr 1fr}
+  .services .photo{position:static;max-width:520px}
+  .services .photo img{aspect-ratio:16/10}
+}
+@media(max-width:640px){
+  body{font-size:16px}
+  .entete .wrap{height:68px}
+  .logo img{height:34px}
+  .entete .tel{padding:.5rem .7rem;font-size:.9rem}
+  .entete .tel .num{display:none}
+  .hero{padding-top:.5rem}
+  .hero .photo{min-height:340px;border-radius:24px}
+  .hero h1 mark{white-space:normal}
+  .simu{padding:1.2rem;border-radius:22px}
+  .simu .corps{grid-template-columns:1fr}
+  .donut{max-width:190px}
+  .pourquoi{grid-template-columns:1fr;padding:2rem 1.4rem;border-radius:24px;gap:1.4rem}
+  section{padding:4rem 0}
+  .cartes-etapes{grid-template-columns:1fr}
+  .carte-etape{min-height:0}
+  .ligne-serv{grid-template-columns:auto 1fr;padding:1.1rem}
+  .ligne-serv .fl{display:none}
+  .faits b{font-size:1.4rem}
+  .contact .wrap{width:100%}
+  .contact .boite{border-radius:0;padding:2.2rem 20px}
+  .contact .deux{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<!--BARRE--><div class="barre-maq" role="navigation" aria-label="Navigation entre les maquettes"><a class="retour" href="index.html">&#8592; <span class="mot">Voir les</span> 3 visuels</a><div class="onglets"><a href="maquette-1-douceur.html"><b>1</b><span>Douceur</span></a><a href="maquette-2-clarte.html"><b>2</b><span>Clarté</span></a><a href="maquette-3-cocon.html" class="actif" aria-current="page"><b>3</b><span>Cocon</span></a></div><div class="fleches"><a href="maquette-2-clarte.html" title="Maquette précédente" aria-label="Maquette précédente">&#8249;</a><a href="maquette-1-douceur.html" title="Maquette suivante" aria-label="Maquette suivante">&#8250;</a></div></div><!--/BARRE-->
+
+<header class="entete">
+  <div class="wrap">
+    <a class="logo" href="#"><img src="assets/img/logo.png" alt="MCA Immo, cabinet de courtage"></a>
+    <nav class="nav" id="nav3" aria-label="Menu principal">
+      <ul>
+        <li><a href="#simulation">Simulation</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#parcours">Parcours</a></li>
+        <li><a href="#equipe">L'équipe</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <a class="tel" href="tel:+33640114481"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span class="num">06 40 11 44 81</span></a>
+    <button class="burger" aria-expanded="false" aria-controls="nav3">Menu</button>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap grille">
+    <div class="photo reveal">
+      <img src="assets/img/fauteuil-jaune.jpg" alt="Intérieur chaleureux avec un fauteuil jaune">
+      <div class="badge"><span class="tetes"><img src="assets/img/mathieu.jpg" alt=""><img src="assets/img/aline.jpg" alt=""></span><span><b>Mathieu et Aline</b><span>Vos courtiers à Mouy depuis 2015 · ★★★★★ 5&nbsp;sur&nbsp;5</span></span></div>
+    </div>
+    <div class="droite reveal">
+      <span class="pastille">● Étude gratuite et sans engagement</span>
+      <h1>Votre prêt immobilier <mark>au meilleur taux,</mark> près de chez vous.</h1>
+      <p class="lead">Dites-nous quel est votre projet : nous calculons votre mensualité, puis nous négocions pour vous auprès de nos partenaires bancaires.</p>
+      <div class="simu" data-calc id="simulation">
+        <p class="q">Quel est votre projet ?</p>
+        <div class="choix">
+          <button type="button" data-projet="220000,25" aria-pressed="true">Acheter un bien</button>
+          <button type="button" data-projet="280000,25" aria-pressed="false">Faire construire</button>
+          <button type="button" data-projet="150000,20" aria-pressed="false">Investir</button>
+          <button type="button" data-projet="120000,15" aria-pressed="false">Renégocier</button>
+        </div>
+        <div class="corps">
+          <div>
+            <label>Montant à emprunter <span data-val="montant"></span><input type="range" name="montant" min="50000" max="600000" step="5000" value="220000"></label>
+            <label>Durée du prêt <span data-val="duree"></span><input type="range" name="duree" min="7" max="25" step="1" value="25"></label>
+            <label>Taux (hors assurance) <span data-val="taux"></span><input type="range" name="taux" min="2" max="5" step="0.05" value="3.3"></label>
+          </div>
+          <div>
+            <div class="donut" data-donut><div class="centre"><small>Par mois</small><b data-mensu></b></div></div>
+            <div class="legende"><div><span><i style="background:var(--sauge-f)"></i>Capital</span><strong data-val="montant"></strong></div><div><span><i style="background:var(--jaune)"></i>Intérêts</span><strong data-cout></strong></div></div>
+          </div>
+        </div>
+        <div class="bas"><p class="mention">Simulation indicative, hors assurance et frais. Votre taux réel dépend de votre profil.</p><a class="btn btn-navy" href="#contact">Faire étudier mon dossier</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="pourquoi reveal">
+    <div><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><h3>Vous gagnez du temps</h3><p>Nous présentons votre dossier à nos partenaires bancaires, vous n'avez pas à faire le tour des banques.</p></div>
+    <div><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg></span><h3>Vous obtenez de meilleures conditions</h3><p>Taux avantageux, frais de dossier négociés et assurance emprunteur optimisée.</p></div>
+    <div><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="4"/><path d="M4 21v-1a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v1"/></svg></span><h3>Vous gardez un seul interlocuteur</h3><p>De la simulation jusqu'à la signature chez le notaire, c'est la même personne qui vous suit.</p></div>
+  </div>
+</div>
+
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="tete reveal"><div><span class="pastille">Nos services</span><h2>Un accompagnement pour chaque projet.</h2></div><p>Un accompagnement professionnel pour les particuliers, dans tout le département de l'Oise.</p></div>
+    <div class="grille">
+      <div>
+        <a class="ligne-serv reveal" href="#"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></span><span><h3>Crédit immobilier</h3><p>Résidence principale, secondaire, investissement locatif ou construction.</p></span><span class="fl">→</span></a>
+        <a class="ligne-serv reveal" href="#"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h13l-3-3M20 17H7l3 3"/></svg></span><span><h3>Rachat de crédits</h3><p>Nous mesurons le gain possible et faisons le lien entre votre ancienne et votre nouvelle banque.</p></span><span class="fl">→</span></a>
+        <a class="ligne-serv reveal" href="#"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></span><span><h3>Recherche de biens</h3><p>Plus de 40 agents immobiliers partenaires pour des biens en avant-première.</p></span><span class="fl">→</span></a>
+        <a class="ligne-serv reveal" href="#"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v18M17 7.5C17 5.6 14.8 4.5 12 4.5S7 5.6 7 7.5 9 10.4 12 11s5 1.9 5 4-2.2 3.5-5 3.5-5-1.2-5-3"/></svg></span><span><h3>Défiscalisation</h3><p>LMNP, Censi-Bouvard et autres solutions d'investissement locatif.</p></span><span class="fl">→</span></a>
+      </div>
+      <figure class="photo reveal"><img src="assets/img/dossier.jpg" alt="Dossier de financement MCA Immo" loading="lazy"><figcaption><b>Votre dossier, monté avec soin.</b> Nous le présentons rapidement à nos partenaires bancaires.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="parcours" id="parcours">
+  <div class="wrap">
+    <div class="tete reveal"><div><span class="pastille">Votre parcours</span><h2>De la recherche du bien au financement.</h2></div><p>Notre service vous accompagne à chaque étape, avec un seul interlocuteur du début à la fin.</p></div>
+    <div class="cartes-etapes">
+      <div class="carte-etape reveal"><span class="n">01</span><h3>Étude de votre budget</h3><p>Pour cibler précisément vos recherches avant d'acheter.</p></div>
+      <div class="carte-etape reveal"><span class="n">02</span><h3>Recherche de votre bien</h3><p>Notre réseau d'agents partenaires vous aide à trouver la perle rare.</p></div>
+      <div class="carte-etape reveal"><span class="n">03</span><h3>Montage et négociation</h3><p>Votre dossier présenté rapidement à nos partenaires bancaires.</p></div>
+      <div class="carte-etape reveal"><span class="n">04</span><h3>Suivi personnalisé</h3><p>Jusqu'à la signature chez le notaire.</p></div>
+    </div>
+    <div class="assurance reveal"><p><b>Et votre assurance emprunteur ?</b> Grâce à la loi Hamon et à l'amendement Bourquin, nous étudions votre contrat pour réduire le coût global de votre crédit.</p><a class="btn btn-navy" href="#contact">En parler</a></div>
+  </div>
+</section>
+
+<section class="equipe" id="equipe">
+  <div class="wrap grille">
+    <div class="portraits reveal">
+      <figure><img src="assets/img/mathieu.jpg" alt="Mathieu, courtier fondateur de MCA Immo" loading="lazy"><figcaption><b>Mathieu</b><span>Courtier, fondateur</span></figcaption></figure>
+      <figure><img src="assets/img/aline.jpg" alt="Aline, courtière chez MCA Immo" loading="lazy"><figcaption><b>Aline</b><span>Courtière</span></figcaption></figure>
+    </div>
+    <div class="reveal">
+      <span class="pastille">Le cabinet</span>
+      <h2 style="font-size:clamp(2rem,3.8vw,3rem);margin-top:.8rem">Deux courtiers, un cabinet à Mouy.</h2>
+      <p class="txt">Installés au 28 rue des Caves depuis 2015, nous recevons sur rendez-vous et prenons le temps de comprendre chaque projet.</p>
+      <div class="faits"><div><b>17 ans</b><span>d'expertise, dont 10 en courtage</span></div><div><b>98&nbsp;%</b><span>de dossiers concrétisés</span></div><div><b>267</b><span>avis, note de 5 sur 5</span></div></div>
+      <div class="secteur">Nous intervenons à <span>Clermont</span><span>Creil</span><span>Beauvais</span><span>Liancourt</span><span>Compiègne</span>et dans toute l'Oise.</div>
+      <a class="btn btn-jaune" href="#contact">Prendre rendez-vous au cabinet</a>
+    </div>
+  </div>
+</section>
+
+<section class="avis" id="avis">
+  <div class="wrap">
+    <div class="tete reveal"><div class="note-line"><b>5/5</b><span class="etoiles" aria-hidden="true">★★★★★</span><span style="color:var(--gris)">sur 267 avis clients</span></div><p>Ils nous ont confié leur projet.</p></div>
+    <div class="defile reveal">
+      <blockquote class="carte-avis"><span class="etoiles" aria-hidden="true">★★★★★</span><p>« Notre dossier a été particulièrement mouvementé et complexe, mais Mathieu a toujours été présent à nos côtés. Nous le recommandons les yeux fermés ! »</p><footer><i>R</i><span><b>Famille R.</b>octobre 2026</span></footer></blockquote>
+      <blockquote class="carte-avis"><span class="etoiles" aria-hidden="true">★★★★★</span><p>« Un grand merci à Aline qui a su me guider, me soutenir tout au long de mon nouveau projet de vie. Sérieuse, disponible, réactive. »</p><footer><i>S</i><span><b>Sabrina D.</b>juin 2026</span></footer></blockquote>
+      <blockquote class="carte-avis"><span class="etoiles" aria-hidden="true">★★★★★</span><p>« Grâce à ses explications claires, ses conseils avisés et son suivi irréprochable, nous avons pu avancer sereinement. »</p><footer><i>N</i><span><b>Nathanaelle &amp; Camille</b>juin 2026</span></footer></blockquote>
+      <blockquote class="carte-avis"><span class="etoiles" aria-hidden="true">★★★★★</span><p>« Mme Effroy m'a accompagnée dans l'achat de mon premier appartement : très professionnelle, consciencieuse, à l'écoute du projet et du client ! »</p><footer><i>L</i><span><b>Léa</b>septembre 2025</span></footer></blockquote>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="boite reveal">
+      <div>
+        <h2>Parlons de votre projet.</h2>
+        <p>Confiez-nous votre projet, vos attentes et vos exigences : un courtier vous rappelle rapidement.</p>
+        <div class="coord">
+          <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><a href="tel:+33640114481"><b>06 40 11 44 81</b></a></div>
+          <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>28 rue des Caves, 60250 Mouy</div>
+          <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Sur rendez-vous, du lundi au samedi : 9h-12h et 14h-19h</div>
+        </div>
+      </div>
+      <form data-maquette>
+        <label>Votre projet<select><option>Crédit immobilier</option><option>Rachat de crédits</option><option>Recherche de biens</option><option>Défiscalisation</option><option>Autre</option></select></label>
+        <div class="deux"><label>Nom et prénom<input type="text" autocomplete="name"></label><label>Téléphone<input type="tel" autocomplete="tel"></label></div>
+        <label>Adresse mail<input type="email" autocomplete="email"></label>
+        <button class="btn btn-navy" type="submit">Être rappelé par un courtier</button>
+        <p class="merci" hidden>Merci, votre demande est bien notée. (Maquette : rien n'est envoyé.)</p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="pied">
+  <div class="wrap">
+    <img src="assets/img/logo.png" alt="MCA Immo">
+    <span>© 2026 MCA Immo · Courtier en prêt immobilier à Mouy, Clermont, Beauvais (60)</span>
+    <nav><a href="#">Actualités</a><a href="#">Témoignages</a><a href="#">Mentions légales</a><a href="#">Confidentialité</a></nav>
+  </div>
+</footer>
+<script src="assets/commun.js"></script>
+</body>
+</html>
