@@ -14,8 +14,8 @@ Trois maquettes HTML autonomes, créées le 4 décembre 2026, après le retour d
 
 - `index.html` : page de choix avec les trois aperçus.
 - `maquette-1-douceur.html` : fond lin, grande photo arrondie avec le simulateur posé dessus, services en tuiles pastel, chiffres clés, parcours, cabinet et secteur, avis, contact. Police DM Sans.
-- `maquette-2-clarte.html` : bleus très clairs, titre centré et simulateur en large bandeau, projets en photos, services en onglets, parcours en frise, secteur en cercles, avis, contact. Police Plus Jakarta Sans.
-- `maquette-3-cocon.html` : crème, pêche et vert sauge, simulateur en deux temps (choix du projet puis réglages) avec graphique capital / intérêts, « pourquoi un courtier », services en liste, parcours en cartes, équipe, avis, contact. Police Figtree.
+- `maquette-2-serenite.html` : DM Sans et écriture manuscrite (Just Another Hand), bandeau « Quel est votre projet ? » relié au simulateur, taux du mois en grands chiffres, simulateur à grande mensualité, engagements, carte du secteur, témoignages, actualités, contact.
+- `maquette-3-horizon.html` : même univers que la 2, mise en page centrée : photo en arche avec simulateur posé dessus, services en panneaux qui s'ouvrent, chiffres géants, expertise en 4 temps, taux en étiquettes, équipe, avis un par un, contact.
 
 Paramètres d'adresse : `?nobar=1` masque la barre jaune (captures), `?static=1` affiche tout sans animation.
 
@@ -39,3 +39,5 @@ Paramètres d'adresse : `?nobar=1` masque la barre jaune (captures), `?static=1`
 - Captures à 1440 px et 390 px des trois maquettes et de l'index.
 - Aucun tiret long dans les fichiers.
 - Formulaires : rien n'est envoyé (message « Maquette : rien n'est envoyé »).
+
+Tous les textes viennent du site actuel mcaimmo.fr, sauf les taux du mois (rubrique proposée, chiffres fictifs).

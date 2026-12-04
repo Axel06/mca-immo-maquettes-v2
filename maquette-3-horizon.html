@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maquette 3, Horizon · MCA Immo, courtier en prêt immobilier dans l'Oise</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="author" content="Axel Caron">
+<meta name="copyright" content="Maquettes (c) Axel Caron 2026. Proposition non contractuelle. Textes et photos de l'équipe : MCA Immo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700;9..40,800&family=Just+Another+Hand&family=Nunito:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/barre.css">
+<style>
+:root{--navy:#0a2c4e;--noir:#111;--gris:#555b61;--jaune:#ffb600;--ocre:#a86f00;--ciel:#cfe5f0;--rose:#f8d9cd;--lilas:#e0dcf3;--miel:#fdf4df;--sauge:#dfeedd;--creme:#fbf7ef;--ligne:#ece6da;--main:'Just Another Hand',cursive}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+[id]{scroll-margin-top:110px}
+body{font-family:'DM Sans',system-ui,sans-serif;background:#fff;color:var(--noir);line-height:1.55;font-size:17px;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-weight:700;line-height:1.08;letter-spacing:-.025em}
+.main{font-family:var(--main);font-weight:400;color:var(--ocre);letter-spacing:0;line-height:.9}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;padding:1rem 1.7rem;border-radius:999px;font:inherit;font-weight:700;text-decoration:none;border:0;cursor:pointer;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 14px 28px -16px rgba(0,0,0,.5)}
+.btn:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--jaune);outline-offset:3px}
+.btn-navy{background:var(--navy);color:#fff}
+.btn-noir{background:var(--noir);color:#fff}
+.btn-jaune{background:var(--jaune);color:var(--navy)}
+.btn svg{width:18px;height:18px}
+.sticker{display:inline-block;font-family:var(--main);font-size:1.8rem;line-height:1;padding:.35rem .9rem .25rem;border-radius:8px;transform:rotate(-5deg);background:var(--noir);color:#fff;box-shadow:0 8px 18px -10px rgba(0,0,0,.5)}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .8s,transform .8s}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* en-tete : logo centre */
+.entete{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--ligne)}
+.entete .wrap{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:84px;gap:1rem}
+.nav ul{list-style:none;display:flex;gap:1.3rem}
+.nav a{text-decoration:none;font-weight:500;font-size:.93rem;white-space:nowrap}
+.nav a:hover{text-decoration:underline;text-underline-offset:4px}
+.logo{display:flex;flex-direction:column;align-items:center;text-decoration:none}
+.logo img{height:40px;width:auto}
+.logo span{font-family:var(--main);font-size:1.3rem;color:var(--ocre);line-height:1;margin-top:2px}
+.entete .droite{justify-self:end;display:flex;gap:.6rem;align-items:center}
+.entete .tel{font-family:var(--main);font-size:1.7rem;text-decoration:none;color:var(--noir);white-space:nowrap}
+.entete .btn{padding:.7rem 1.2rem;font-size:.93rem;white-space:nowrap}
+.burger{display:none;background:var(--creme);border:0;border-radius:8px;padding:.6rem 1rem;font:inherit;font-weight:700;cursor:pointer}
+@media(max-width:1080px){
+  .entete .wrap{grid-template-columns:auto 1fr}
+  .logo{align-items:flex-start}
+  .burger{display:inline-block}
+  .entete .btn,.entete .tel{display:none}
+  .nav{position:absolute;left:0;right:0;top:100%;background:#fff;padding:1rem 20px 1.3rem;display:none;border-bottom:1px solid var(--ligne)}
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.8rem}
+  .nav{order:3}
+}
+
+/* hero centre */
+.hero{padding:3.5rem 0 0;text-align:center}
+.hero h1{font-size:clamp(2.6rem,5.4vw,4.8rem);max-width:15ch;margin:1.2rem auto .4rem}
+.hero h1 .main{display:block;font-size:1.15em;margin-top:.1em}
+.hero .lead{max-width:56ch;margin:1rem auto 0;font-size:1.08rem}
+.panorama{position:relative;margin-top:2.6rem}
+.panorama .photo{border-radius:999px 999px 40px 40px;overflow:hidden;height:440px}
+.panorama .photo img{width:100%;height:100%;object-fit:cover;object-position:center 60%}
+.panorama .note{position:absolute;top:28px;right:6%;background:#fff;border-radius:999px;padding:.45rem 1rem;font-size:.9rem;font-weight:600;box-shadow:0 10px 24px -14px rgba(0,0,0,.5)}
+.panorama .note span{color:var(--jaune);letter-spacing:1px}
+.simu{position:relative;z-index:2;margin:-110px auto 0;width:min(1060px,calc(100% - 40px));background:#fff;border-radius:22px;box-shadow:0 30px 70px -30px rgba(0,0,0,.4);padding:1.5rem 1.8rem;display:grid;grid-template-columns:repeat(3,1fr) auto;gap:1.6rem;align-items:center;text-align:left}
+.simu .titre{grid-column:1/-1;display:flex;align-items:baseline;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.simu .titre h2{font-size:1.35rem}
+.simu .titre h2 .main{font-size:1.4em}
+.simu .titre small{font-size:.8rem;color:var(--gris)}
+.simu label{display:block;font-size:.88rem;font-weight:500;color:var(--gris)}
+.simu label span{display:block;font-size:1.4rem;font-weight:800;color:var(--noir);letter-spacing:-.02em}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:7px;border-radius:7px;margin-top:.6rem;background:linear-gradient(90deg,var(--noir) var(--rempli,50%),#e7e2d8 var(--rempli,50%));cursor:pointer}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:24px;height:24px;border-radius:50%;background:var(--jaune);border:4px solid #fff;box-shadow:0 2px 8px rgba(0,0,0,.35)}
+input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;background:var(--jaune);border:4px solid #fff}
+.simu .res{background:var(--miel);border-radius:16px;padding:1rem 1.2rem;text-align:center;min-width:230px}
+.simu .res small{font-size:.82rem;font-weight:600}
+.simu .res b{display:block;font-size:2.4rem;font-weight:800;letter-spacing:-.05em;line-height:1;margin:.15rem 0 .6rem;white-space:nowrap}
+.simu .res .btn{padding:.75rem 1.1rem;font-size:.9rem;width:100%}
+
+/* services en panneaux */
+section{padding:6rem 0}
+.titre-c{text-align:center;margin-bottom:2.8rem}
+.titre-c h2{font-size:clamp(2rem,3.6vw,2.9rem)}
+.titre-c h2 .main{font-size:1.3em}
+.titre-c p{margin-top:.6rem;color:var(--gris)}
+.panneaux{display:flex;gap:1rem;height:400px}
+.panneau{flex:1;border-radius:24px;padding:1.8rem 1.6rem;display:flex;flex-direction:column;justify-content:flex-end;position:relative;overflow:hidden;transition:flex .6s cubic-bezier(.4,.1,.2,1);text-decoration:none;min-width:0}
+.panneau:nth-child(1){background:var(--ciel)}.panneau:nth-child(2){background:var(--rose)}.panneau:nth-child(3){background:var(--sauge)}.panneau:nth-child(4){background:var(--lilas)}
+.panneau .num{position:absolute;top:1rem;left:1.4rem;font-family:var(--main);font-size:4.5rem;line-height:1;color:rgba(0,0,0,.25)}
+.panneau h3{font-size:1.55rem}
+.panneau p{font-size:.95rem;max-width:34ch;max-height:0;opacity:0;overflow:hidden;transition:max-height .6s,opacity .4s,margin .4s}
+.panneau u{font-weight:700;font-size:.92rem;text-underline-offset:3px;max-height:0;opacity:0;overflow:hidden;transition:max-height .6s,opacity .4s}
+.panneau.ouvert{flex:2.4}
+.panneau.ouvert p{max-height:10em;opacity:1;margin:.6rem 0 .8rem}
+.panneau.ouvert u{max-height:2em;opacity:1}
+
+/* chiffres geants */
+.chiffres{background:var(--creme)}
+.chiffres .grille{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;align-items:end}
+.gros{position:relative;text-align:center}
+.gros b{display:block;font-weight:800;letter-spacing:-.06em;line-height:.85;font-size:clamp(5rem,10vw,8.5rem)}
+.gros b sup{font-size:.35em;letter-spacing:0;vertical-align:top;margin-left:.04em}
+.gros .sticker{margin-top:.9rem;font-size:1.6rem}
+.gros:nth-child(2) .sticker{background:var(--jaune);color:var(--noir);transform:rotate(4deg)}
+.gros:nth-child(3) .sticker{transform:rotate(-2deg)}
+.gros:nth-child(4) .sticker{background:var(--ciel);color:var(--noir);transform:rotate(6deg)}
+.chiffres .source{text-align:center;font-size:.85rem;color:var(--gris);margin-top:2.4rem}
+
+/* expertise en 4 temps */
+.expertise .grille{display:grid;grid-template-columns:repeat(4,1fr);gap:2rem;position:relative}
+.expertise .grille::before{content:"";position:absolute;left:6%;right:6%;top:42px;border-top:2px dashed #e3cf9f}
+.temps{position:relative;text-align:center}
+.temps .n{width:84px;height:84px;margin:0 auto 1rem;border-radius:50%;background:var(--miel);border:2px solid #f0dca8;display:grid;place-items:center;font-family:var(--main);font-size:3.2rem;color:var(--ocre);line-height:1}
+.temps h3{font-size:1.3rem;margin-bottom:.4rem}
+.temps p{font-size:.93rem;color:var(--gris)}
+
+/* taux en etiquettes */
+.taux{background:#fff;padding-top:2rem}
+.tickets{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.ticket{position:relative;border:2px solid var(--noir);border-radius:18px;padding:1.6rem 1.2rem 1.3rem;text-align:center;background:#fff;transition:transform .3s}
+.ticket:nth-child(odd){transform:rotate(-1.5deg)}.ticket:nth-child(even){transform:rotate(1.5deg)}
+.ticket:hover{transform:rotate(0) translateY(-6px)}
+.ticket::before{content:"";position:absolute;top:14px;left:50%;width:14px;height:14px;margin-left:-7px;border-radius:50%;border:2px solid var(--noir);background:var(--creme)}
+.ticket .duree{font-family:var(--main);font-size:2rem;color:var(--ocre);display:block;margin-top:.5rem}
+.ticket b{display:block;font-weight:800;font-size:3.6rem;letter-spacing:-.05em;line-height:1}
+.ticket b sup{font-size:.4em;vertical-align:top}
+.ticket:nth-child(1){background:var(--ciel)}.ticket:nth-child(2){background:var(--miel)}.ticket:nth-child(3){background:var(--rose)}.ticket:nth-child(4){background:var(--sauge)}
+.taux .mention{text-align:center;font-size:.85rem;color:var(--gris);margin-top:1.6rem}
+
+/* equipe */
+.equipe .grille{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center}
+.duo{display:flex;justify-content:center;gap:1.5rem}
+.portrait{text-align:center}
+.portrait .rond{width:230px;height:230px;border-radius:50%;overflow:hidden;margin:0 auto;border:8px solid var(--miel)}
+.portrait:nth-child(2){margin-top:4rem}
+.portrait:nth-child(2) .rond{border-color:var(--ciel)}
+.portrait img{width:100%;height:100%;object-fit:cover;object-position:center 20%}
+.portrait .nom{font-family:var(--main);font-size:2.6rem;color:var(--ocre);display:block;margin-top:.6rem;line-height:1}
+.portrait small{font-size:.9rem;color:var(--gris)}
+.equipe h2{font-size:clamp(2.1rem,3.8vw,3rem)}
+.equipe h2 .main{display:block;font-size:1.3em}
+.equipe p{margin:1.1rem 0;max-width:46ch}
+.equipe .villes{display:flex;flex-wrap:wrap;gap:.45rem;margin:1.2rem 0 1.8rem}
+.equipe .villes span{background:var(--creme);border-radius:999px;padding:.35rem .85rem;font-size:.9rem}
+
+/* avis : une grande citation */
+.avis{background:var(--miel);text-align:center}
+.citation{max-width:860px;margin:0 auto;position:relative;min-height:15rem}
+.citation blockquote{position:absolute;inset:0;opacity:0;transition:opacity .6s;pointer-events:none}
+.citation blockquote.actif{position:relative;opacity:1;pointer-events:auto}
+.citation .guill{font-family:var(--main);font-size:6rem;line-height:.5;color:var(--ocre);display:block;height:2.2rem}
+.citation p{font-size:clamp(1.3rem,2.4vw,1.9rem);font-weight:500;line-height:1.35;letter-spacing:-.01em}
+.citation footer{margin-top:1.2rem;font-family:var(--main);font-size:2rem;color:var(--ocre)}
+.points{display:flex;justify-content:center;gap:.6rem;margin-top:1.4rem}
+.points button{width:12px;height:12px;border-radius:50%;border:0;background:#e6d3a3;cursor:pointer;padding:0}
+.points button[aria-current=true]{background:var(--noir);width:34px;border-radius:8px}
+.avis .etoiles{font-size:1rem;margin-bottom:1.6rem;font-weight:600}
+.avis .etoiles span{color:var(--jaune);letter-spacing:2px}
+.avis .actions{margin-top:2rem;display:flex;gap:.7rem;justify-content:center;flex-wrap:wrap}
+
+/* contact */
+.contact .boite{position:relative;background:var(--ciel);border-radius:26px;padding:4rem 3rem 3rem;display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}
+.contact .boite>.sticker{position:absolute;top:-18px;left:3rem;font-size:2rem}
+.contact h2{font-size:clamp(2rem,3.8vw,3rem)}
+.contact h2 .main{display:block;font-size:1.25em;color:var(--noir)}
+.contact .infos{margin-top:1.4rem;display:grid;gap:.5rem;font-weight:500}
+.contact .infos a{font-family:var(--main);font-size:2.2rem;text-decoration:none;line-height:1}
+.contact form{background:#fff;border-radius:18px;padding:1.6rem;display:grid;gap:.85rem}
+.contact label{display:grid;gap:.3rem;font-size:.86rem;font-weight:600;color:var(--gris)}
+.contact input,.contact select{font:inherit;padding:.85rem .95rem;border:1.5px solid var(--ligne);border-radius:999px;background:#fff;width:100%}
+.contact .deux{display:grid;grid-template-columns:1fr 1fr;gap:.85rem}
+.merci{background:var(--sauge);border-radius:12px;padding:.8rem 1rem;font-weight:600}
+
+footer.pied{padding:3rem 0;text-align:center;font-size:.92rem;color:var(--gris)}
+footer.pied img{height:38px;width:auto;margin:0 auto .8rem}
+footer.pied nav{display:flex;justify-content:center;gap:1.4rem;flex-wrap:wrap;margin-top:.8rem}
+footer.pied a{text-decoration:none}
+
+@media(max-width:1024px){
+  .simu{grid-template-columns:1fr 1fr 1fr;margin-top:-80px}
+  .simu .res{grid-column:1/-1}
+  .panneaux{flex-direction:column;height:auto}
+  .panneau{min-height:0;padding:1.4rem}
+  .panneau .num{position:static;font-size:3rem}
+  .panneau p,.panneau u{max-height:none;opacity:1}
+  .panneau p{margin:.5rem 0 .6rem}
+  .chiffres .grille,.tickets{grid-template-columns:1fr 1fr;row-gap:2.6rem}
+  .expertise .grille{grid-template-columns:1fr 1fr}
+  .expertise .grille::before{display:none}
+  .equipe .grille,.contact .boite{grid-template-columns:1fr}
+}
+@media(max-width:640px){
+  body{font-size:16px}
+  .entete .wrap{height:70px}
+  .logo img{height:34px}
+  .logo span{font-size:1.1rem}
+  .hero{padding-top:2rem}
+  .panorama .photo{height:280px;border-radius:160px 160px 24px 24px}
+  .panorama .note{right:50%;transform:translateX(50%);top:auto;bottom:96px;white-space:nowrap}
+  .simu{grid-template-columns:1fr;padding:1.3rem;gap:1.1rem;margin-top:-60px}
+  .simu label span{display:inline;float:right;font-size:1.15rem}
+  section{padding:4.2rem 0}
+  .gros b{font-size:4.6rem}
+  .expertise .grille{grid-template-columns:1fr}
+  .tickets{gap:1rem}
+  .ticket b{font-size:2.6rem}
+  .portrait .rond{width:140px;height:140px;border-width:6px}
+  .portrait:nth-child(2){margin-top:2.5rem}
+  .portrait .nom{font-size:2rem}
+  .citation{min-height:19rem}
+  .contact .wrap{width:100%}
+  .contact .boite{border-radius:0;padding:3.4rem 20px 2.4rem}
+  .contact .boite>.sticker{left:20px}
+  .contact .deux{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<!--BARRE--><div class="barre-maq" role="navigation" aria-label="Navigation entre les maquettes"><a class="retour" href="index.html">&#8592; <span class="mot">Voir les</span> 3 visuels</a><div class="onglets"><a href="maquette-1-douceur.html"><b>1</b><span>Douceur</span></a><a href="maquette-2-serenite.html"><b>2</b><span>Sérénité</span></a><a href="maquette-3-horizon.html" class="actif" aria-current="page"><b>3</b><span>Horizon</span></a></div><div class="fleches"><a href="maquette-2-serenite.html" title="Maquette précédente" aria-label="Maquette précédente">&#8249;</a><a href="maquette-1-douceur.html" title="Maquette suivante" aria-label="Maquette suivante">&#8250;</a></div></div><!--/BARRE-->
+
+<header class="entete">
+  <div class="wrap">
+    <nav class="nav" id="nav3" aria-label="Menu principal">
+      <ul>
+        <li><a href="#services">Nos services</a></li>
+        <li><a href="#expertise">Notre expertise</a></li>
+        <li><a href="#equipe">Le cabinet</a></li>
+        <li><a href="#avis">Témoignages</a></li>
+      </ul>
+    </nav>
+    <a class="logo" href="#"><img src="assets/img/logo.png" alt="MCA Immo, cabinet de courtage"><span>courtier à Mouy</span></a>
+    <div class="droite">
+      <a class="tel" href="tel:+33640114481">06 40 11 44 81</a>
+      <a class="btn btn-navy" href="#contact">Prendre rendez-vous</a>
+      <button class="burger" aria-expanded="false" aria-controls="nav3">Menu</button>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="hero" style="padding-bottom:0">
+  <div class="wrap reveal">
+    <span class="sticker">depuis 2015 à Mouy</span>
+    <h1>Votre prêt immobilier au meilleur taux, <span class="main">adapté à votre profil.</span></h1>
+    <p class="lead">Courtier en prêt immobilier dans l'Oise : MCA Immo vous accompagne de la recherche de biens et du montage du dossier jusqu'au déblocage des fonds.</p>
+  </div>
+  <div class="panorama reveal">
+    <div class="wrap"><div class="photo"><img src="assets/img/appartement.jpg" alt="Appartement lumineux"></div></div>
+    <span class="note"><span aria-hidden="true">★★★★★</span> 5 sur 5 · 267 avis</span>
+  </div>
+  <div class="simu reveal" data-calc id="simulation">
+    <div class="titre"><h2>Estimation <span class="main">gratuite</span> de votre prêt</h2><small>Simulation indicative, hors assurance et frais.</small></div>
+    <label>Montant à emprunter <span data-val="montant"></span><input type="range" name="montant" min="50000" max="600000" step="5000" value="220000"></label>
+    <label>Durée du prêt <span data-val="duree"></span><input type="range" name="duree" min="7" max="25" step="1" value="25"></label>
+    <label>Taux hors assurance <span data-val="taux"></span><input type="range" name="taux" min="2" max="5" step="0.05" value="3.3"></label>
+    <div class="res"><small>Votre mensualité</small><b data-mensu></b><a class="btn btn-noir" href="#contact">Faire étudier mon dossier</a></div>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="titre-c reveal"><h2>Nos services, <span class="main">pour les particuliers</span></h2><p>Un accompagnement professionnel, quel que soit votre projet.</p></div>
+    <div class="panneaux reveal" id="panneaux">
+      <a class="panneau ouvert" href="#"><span class="num">01</span><h3>Crédit immobilier</h3><p>Un premier achat ? Un investissement locatif ? MCA Immo vous accompagne et vous conseille pour trouver la meilleure solution de financement à votre projet.</p><u>En savoir plus →</u></a>
+      <a class="panneau" href="#"><span class="num">02</span><h3>Rachat de crédits</h3><p>Vous avez effectué l'achat d'un bien immobilier il y a quelques années et souhaitez profiter de la baisse des taux ?</p><u>En savoir plus →</u></a>
+      <a class="panneau" href="#"><span class="num">03</span><h3>Recherche de biens</h3><p>Qu'il s'agisse d'un achat ou d'une location, notre équipe est à votre disposition pour vous aider à trouver le bien idéal.</p><u>En savoir plus →</u></a>
+      <a class="panneau" href="#"><span class="num">04</span><h3>Défiscalisation</h3><p>Spécialisé en prêt immobilier, le cabinet MCA Immo a naturellement développé une expertise sur le conseil en défiscalisation immobilière.</p><u>En savoir plus →</u></a>
+    </div>
+  </div>
+</section>
+
+<section class="chiffres">
+  <div class="wrap">
+    <div class="titre-c reveal"><h2>MCA Immo <span class="main">en chiffres</span></h2></div>
+    <div class="grille">
+      <div class="gros reveal"><b>17</b><span class="sticker">années d'expertise</span></div>
+      <div class="gros reveal"><b>98<sup>%</sup></b><span class="sticker">de concrétisation</span></div>
+      <div class="gros reveal"><b>267</b><span class="sticker">avis, 5 sur 5</span></div>
+      <div class="gros reveal"><b>2</b><span class="sticker">pros à votre service</span></div>
+    </div>
+    <p class="source">17 ans d'expertise : 10 en tant que courtiers et 7 en banque.</p>
+  </div>
+</section>
+
+<section class="expertise" id="expertise">
+  <div class="wrap">
+    <div class="titre-c reveal"><h2>Notre expertise <span class="main">pour votre accompagnement</span></h2></div>
+    <div class="grille">
+      <div class="temps reveal"><span class="n">1</span><h3>Écoute</h3><p>Notre équipe prend en charge votre projet immobilier dans sa globalité, avec notre réseau d'agents immobiliers partenaires pour la recherche du bien.</p></div>
+      <div class="temps reveal"><span class="n">2</span><h3>Expérience</h3><p>Un accompagnement clé en main : résidence principale, résidence secondaire ou investissement locatif.</p></div>
+      <div class="temps reveal"><span class="n">3</span><h3>Professionnalisme</h3><p>Forte de 10 ans passés au sein des grandes banques nationales, l'équipe répond à toutes vos interrogations.</p></div>
+      <div class="temps reveal"><span class="n">4</span><h3>Résultat</h3><p>Votre satisfaction au centre de nos priorités, et un suivi de près du bon déroulement de votre dossier.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="taux" id="taux">
+  <div class="wrap">
+    <div class="titre-c reveal"><h2>Les taux <span class="main">du moment</span></h2><p>Mis à jour chaque mois par le cabinet.</p></div>
+    <div class="tickets">
+      <div class="ticket reveal"><span class="duree">sur 10 ans</span><b>2,95<sup>%</sup></b></div>
+      <div class="ticket reveal"><span class="duree">sur 15 ans</span><b>3,05<sup>%</sup></b></div>
+      <div class="ticket reveal"><span class="duree">sur 20 ans</span><b>3,15<sup>%</sup></b></div>
+      <div class="ticket reveal"><span class="duree">sur 25 ans</span><b>3,25<sup>%</sup></b></div>
+    </div>
+    <p class="mention">Nouvelle rubrique proposée. Taux fictifs pour l'exemple : MCA Immo les mettra à jour chaque mois.</p>
+  </div>
+</section>
+
+<section class="equipe" id="equipe" style="background:#fff">
+  <div class="wrap grille">
+    <div class="duo reveal">
+      <div class="portrait"><div class="rond"><img src="assets/img/mathieu.jpg" alt="Mathieu, courtier chez MCA Immo" loading="lazy"></div><span class="nom">Mathieu</span><small>Courtier</small></div>
+      <div class="portrait"><div class="rond"><img src="assets/img/aline.jpg" alt="Aline, courtière chez MCA Immo" loading="lazy"></div><span class="nom">Aline</span><small>Courtière</small></div>
+    </div>
+    <div class="reveal">
+      <h2>Un cabinet à taille humaine <span class="main">au cœur de l'Oise</span></h2>
+      <p>Installés depuis 2015 à Mouy, à seulement 10 km de Clermont, 15 km de Creil et 25 km de Beauvais, nos experts en financement vous accompagnent dans tout le département.</p>
+      <div class="villes"><span>Mouy</span><span>Clermont</span><span>Compiègne</span><span>Beauvais</span><span>Creil</span><span>Saint-Maximin</span><span>Nogent-sur-Oise</span><span>Liancourt</span></div>
+      <a class="btn btn-navy" href="#contact">Prendre rendez-vous au cabinet</a>
+    </div>
+  </div>
+</section>
+
+<section class="avis" id="avis">
+  <div class="wrap">
+    <p class="etoiles reveal"><span aria-hidden="true">★★★★★</span> Noté 5 sur 5, basé sur 267 avis</p>
+    <div class="citation" id="citation" aria-live="polite">
+      <blockquote class="actif"><span class="guill" aria-hidden="true">“</span><p>Notre dossier a été particulièrement mouvementé et complexe, mais Mathieu a toujours été présent à nos côtés. Nous le recommandons les yeux fermés !</p><footer>Famille R.</footer></blockquote>
+      <blockquote><span class="guill" aria-hidden="true">“</span><p>Un grand merci à Aline qui a su me guider, me soutenir tout au long de mon nouveau projet de vie. Sérieuse, disponible, réactive.</p><footer>Sabrina D.</footer></blockquote>
+      <blockquote><span class="guill" aria-hidden="true">“</span><p>Grâce à ses explications claires, ses conseils avisés et son suivi irréprochable, nous avons pu avancer sereinement. Un grand merci Mathieu.</p><footer>Nathanaelle &amp; Camille</footer></blockquote>
+    </div>
+    <div class="points" id="points"><button aria-label="Avis 1" aria-current="true"></button><button aria-label="Avis 2"></button><button aria-label="Avis 3"></button></div>
+    <div class="actions"><a class="btn btn-noir" href="#">Lire tous les témoignages</a><a class="btn btn-jaune" href="#">Témoigner</a></div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="boite reveal">
+      <span class="sticker">Pour un rendez-vous</span>
+      <div>
+        <h2>Contactez-nous <span class="main">on étudie votre projet.</span></h2>
+        <div class="infos">
+          <a href="tel:+33640114481">06 40 11 44 81</a>
+          <span>28 rue des Caves, 60250 Mouy</span>
+          <span>Uniquement sur rendez-vous, du lundi au samedi : 9h-12h et 14h-19h</span>
+        </div>
+      </div>
+      <form data-maquette>
+        <label>Votre projet<select><option>Crédits prêts immobiliers</option><option>Défiscalisation immobilière</option><option>Recherche de biens immobiliers</option><option>Autres</option></select></label>
+        <div class="deux"><label>Nom et prénom<input type="text" autocomplete="name"></label><label>Téléphone<input type="tel" autocomplete="tel"></label></div>
+        <label>Adresse mail<input type="email" autocomplete="email"></label>
+        <button class="btn btn-noir" type="submit">Envoyer ma demande</button>
+        <p class="merci" hidden>Merci, votre demande est bien notée. (Maquette : rien n'est envoyé.)</p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="pied">
+  <div class="wrap">
+    <img src="assets/img/logo.png" alt="MCA Immo">
+    <span>© 2026 MCA Immo · Courtier prêt immobilier à Mouy, Clermont, Beauvais (60)</span>
+    <nav><a href="#">Actualités</a><a href="#">Témoignages</a><a href="#">Mentions légales</a><a href="#">Politique de confidentialité</a></nav>
+  </div>
+</footer>
+<script src="assets/commun.js"></script>
+<script>
+/* panneaux de services : celui survolé ou touché s'ouvre */
+(function () {
+  var p = [].slice.call(document.querySelectorAll('.panneau'));
+  function ouvrir(x) { p.forEach(function (y) { y.classList.toggle('ouvert', y === x); }); }
+  p.forEach(function (x) { x.addEventListener('mouseenter', function () { ouvrir(x); }); x.addEventListener('focus', function () { ouvrir(x); }); });
+})();
+/* avis : une citation à la fois */
+(function () {
+  var q = [].slice.call(document.querySelectorAll('#citation blockquote')), d = [].slice.call(document.querySelectorAll('#points button')), i = 0, t;
+  function aller(n) { i = (n + q.length) % q.length; q.forEach(function (x, k) { x.classList.toggle('actif', k === i); }); d.forEach(function (x, k) { x.setAttribute('aria-current', k === i ? 'true' : 'false'); }); }
+  d.forEach(function (x, k) { x.addEventListener('click', function () { aller(k); clearInterval(t); }); });
+  if (!/static/.test(location.search)) t = setInterval(function () { aller(i + 1); }, 6000);
+})();
+</script>
+</body>
+</html>
