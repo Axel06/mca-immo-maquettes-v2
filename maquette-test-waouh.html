@@ -170,8 +170,9 @@ input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;bac
 .carte-r:nth-child(1){background:var(--sauge)}.carte-r:nth-child(2){background:var(--navy);color:#fff}.carte-r:nth-child(3){background:#fff;box-shadow:0 24px 50px -30px rgba(0,0,0,.35)}
 .carte-r h3{font-size:1.7rem}
 .carte-r:nth-child(2) h3{color:#fff}
-.carte-r p{font-size:.95rem;max-width:30ch}
-.carte-r .btn{margin-top:auto}
+.carte-r p{font-size:.98rem;max-width:34ch}
+.carte-r>b{margin-top:auto}
+.carte-r:nth-child(2) p,.carte-r:nth-child(2) b{color:#fff}
 
 /* actualites */
 .actus{background:var(--navy);color:#fff}
@@ -248,14 +249,14 @@ footer.pied .et{color:var(--jaune)}
 <header class="entete">
   <div class="wrap">
     <div class="boite">
-      <a class="logo" href="#"><img src="assets/img/logo.png" alt="MCA Immo, cabinet de courtage"><span class="devise">Votre courtier,<br>tout près de vous.</span></a>
+      <a class="logo" href="#"><img src="assets/img/logo.png" alt="MCA Immo, cabinet de courtage"><span class="devise">Courtier à Mouy,<br>dans l'Oise (60)</span></a>
       <nav class="nav" id="navT" aria-label="Menu principal">
         <ul>
           <li class="projet"><a href="#simulation">Votre projet</a></li>
           <li><a href="#taux">Taux du mois</a></li>
           <li><a href="#cabinet">Le cabinet</a></li>
           <li><a href="#localisation">Nous trouver</a></li>
-          <li><a href="#rejoindre">Rejoignez-nous</a></li>
+          <li><a href="#avis">Témoignages</a></li>
         </ul>
       </nav>
       <a class="btn btn-navy" href="#contact">Prendre rendez-vous</a>
@@ -270,8 +271,8 @@ footer.pied .et{color:var(--jaune)}
   <div class="wrap">
     <div class="texte reveal">
       <span class="avis-mini"><span class="et" aria-hidden="true">★★★★★</span><u>267 avis</u> · 5 sur 5</span>
-      <h1>Votre prêt immobilier, <span class="main">sans prise de tête.</span></h1>
-      <p>Mathieu et Aline cherchent pour vous le meilleur taux, montent votre dossier et vous suivent jusqu'au notaire. <b>On s'occupe de tout ?</b></p>
+      <h1>Concrétisez votre projet immobilier <span class="main">en toute sérénité.</span></h1>
+      <p>Depuis plus de 10 ans, MCA Immo accompagne les futurs propriétaires à Mouy, Clermont-de-l'Oise, Liancourt, Creil, Beauvais et dans tout le département de l'Oise. <b>Votre prêt immobilier au meilleur taux.</b></p>
       <a class="btn btn-navy" href="#simulation">Simuler mon prêt <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
     </div>
   </div>
@@ -294,7 +295,7 @@ footer.pied .et{color:var(--jaune)}
 <section class="taux" id="taux">
   <div class="wrap titre-c reveal">
     <h2>Nos meilleurs <span class="main">taux du mois</span></h2>
-    <p>Les taux obtenus pour nos clients ce mois-ci, <a href="#simulation">à tester dans le simulateur</a> :</p>
+    <p>Les taux du moment, mis à jour chaque mois par le cabinet, <a href="#simulation">à tester dans le simulateur</a> :</p>
   </div>
   <div class="piste" aria-roledescription="carrousel" aria-label="Taux du mois">
     <div class="rail" id="rail">
@@ -305,7 +306,7 @@ footer.pied .et{color:var(--jaune)}
     </div>
   </div>
   <div class="taux-nav" id="tauxNav"><button aria-label="Taux sur 15 ans" aria-current="true"></button><button aria-label="Taux sur 20 ans"></button><button aria-label="Taux sur 25 ans"></button><button aria-label="Taux sur 10 ans"></button></div>
-  <p class="note">Exemple de mise en page : taux fictifs, mis à jour chaque mois par MCA Immo depuis l'administration.</p>
+  <p class="note">Nouvelle rubrique proposée. Taux fictifs pour l'exemple : MCA Immo les mettra à jour chaque mois.</p>
 </section>
 
 <section class="simu-sec" id="simulation">
@@ -337,13 +338,13 @@ footer.pied .et{color:var(--jaune)}
       <svg viewBox="0 0 200 120" fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 96 100 24l86 72"/><path d="M58 100v-20M142 100v-20"/></svg>
     </div>
     <div class="reveal">
-      <h2>Un courtier <span class="main">rien que pour vous</span></h2>
-      <p class="intro">Vous avez un projet, et sûrement quelques doutes ? Vous avez tout intérêt à le confier à Mathieu ou à Aline : un seul interlocuteur, du premier rendez-vous jusqu'au notaire.</p>
+      <h2>Nos engagements <span class="main">pour votre projet</span></h2>
+      <p class="intro">Notre équipe d'experts est à votre écoute pour prendre en charge votre projet immobilier dans sa globalité, avec un seul interlocuteur.</p>
       <div class="atouts">
-        <div><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/></svg>Sur mesure</b><p>Un suivi personnalisé, adapté à votre situation et à votre budget.</p></div>
-        <div><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/></svg>Plus serein, plus vite</b><p>Nous présentons votre dossier à nos partenaires bancaires à votre place.</p></div>
-        <div><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/></svg>Tout pour votre taux</b><p>Taux avantageux, frais de dossier négociés, assurance optimisée.</p></div>
-        <div><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/></svg>Libre de choisir</b><p>L'étude de votre financement est gratuite et sans engagement.</p></div>
+        <div><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/></svg>Expertise locale</b><p>Une parfaite connaissance du marché immobilier de l'Oise et de ses réseaux bancaires.</p></div>
+        <div><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/></svg>Financement sur-mesure</b><p>Recherche active du prêt immobilier au meilleur taux, adapté à votre profil.</p></div>
+        <div><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/></svg>Accompagnement global</b><p>De la recherche de biens et du montage du dossier jusqu'au déblocage des fonds.</p></div>
+        <div><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/></svg>Solutions diversifiées</b><p>Prêt immobilier, défiscalisation immobilière et rachat de crédits.</p></div>
       </div>
     </div>
   </div>
@@ -387,14 +388,15 @@ footer.pied .et{color:var(--jaune)}
   </div>
 </section>
 
-<section class="rejoindre" id="rejoindre">
+<section class="rejoindre" id="avis">
   <div class="wrap">
-    <div class="titre-c reveal"><h2>Rejoignez <span class="main">l'aventure MCA Immo</span></h2><p>Clients, partenaires, futurs collègues : il y a une place pour vous.</p></div>
+    <div class="titre-c reveal"><h2>Ils nous ont fait <span class="main">confiance</span></h2><p><span style="color:var(--jaune)">★★★★★</span> Noté 5 sur 5, basé sur 267 avis</p></div>
     <div class="grille">
-      <div class="carte-r reveal"><span class="sticker" style="font-size:1.5rem">+ de 40 agents</span><h3>Devenez agent partenaire</h3><p>Vous êtes agent immobilier dans l'Oise ? Rejoignez notre réseau et proposez à nos clients vos biens en avant-première.</p><a class="btn btn-noir" href="#contact">Nous contacter</a></div>
-      <div class="carte-r reveal"><span class="sticker" style="font-size:1.5rem;background:var(--jaune);color:var(--noir)">on recrute ?</span><h3>Candidature spontanée</h3><p>Le courtage vous attire ? Envoyez-nous votre CV, nous le lirons avec la plus grande attention.</p><a class="btn btn-jaune" href="#contact">Envoyer mon CV</a></div>
-      <div class="carte-r reveal"><span class="sticker" style="font-size:1.5rem">5 sur 5</span><h3>Témoignez</h3><p>Nous vous avons accompagné ? Partagez votre expérience et rejoignez nos 267 clients qui nous ont laissé un avis.</p><a class="btn btn-navy" href="#">Laisser mon avis</a></div>
+      <blockquote class="carte-r reveal"><span class="sticker" style="font-size:1.5rem">5 sur 5</span><p>« Notre dossier a été particulièrement mouvementé et complexe, mais Mathieu a toujours été présent à nos côtés. Nous le recommandons les yeux fermés ! »</p><b>Famille R.</b></blockquote>
+      <blockquote class="carte-r reveal"><span class="sticker" style="font-size:1.5rem;background:var(--jaune);color:var(--noir)">5 sur 5</span><p>« Un grand merci à Aline qui a su me guider, me soutenir tout au long de mon nouveau projet de vie. Sérieuse, disponible, réactive. »</p><b>Sabrina D.</b></blockquote>
+      <blockquote class="carte-r reveal"><span class="sticker" style="font-size:1.5rem">5 sur 5</span><p>« Grâce à ses explications claires, ses conseils avisés et son suivi irréprochable, nous avons pu avancer sereinement. Un grand merci Mathieu. »</p><b>Nathanaelle &amp; Camille</b></blockquote>
     </div>
+    <div class="titre-c reveal" style="margin-top:2.2rem"><a class="btn btn-navy" href="#">Lire tous les témoignages</a> &nbsp; <a class="btn btn-jaune" href="#">Témoigner</a></div>
   </div>
 </section>
 
@@ -402,8 +404,8 @@ footer.pied .et{color:var(--jaune)}
   <div class="wrap">
     <div class="tete reveal"><h2>Dernières actualités</h2><a class="btn btn-jaune" href="#">Voir toutes les actualités <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
     <div class="liste">
-      <a class="actu reveal" href="#"><img src="assets/img/actu-taux-usure.jpg" alt="" loading="lazy"><span><small>Actualités</small><b>Taux d'usure : ce qui change pour votre prêt immobilier</b><u>Lire l'article →</u></span></a>
-      <a class="actu reveal" href="#"><img src="assets/img/actu-endettement.jpg" alt="" loading="lazy"><span><small>Conseils</small><b>Taux d'endettement : comment le calculer avant d'acheter</b><u>Lire l'article →</u></span></a>
+      <a class="actu reveal" href="#"><img src="assets/img/actu-taux-usure.jpg" alt="" loading="lazy"><span><small>Actualités</small><b>Le taux d'usure</b><u>Lire l'article →</u></span></a>
+      <a class="actu reveal" href="#"><img src="assets/img/actu-endettement.jpg" alt="" loading="lazy"><span><small>Actualités</small><b>Vers un allègement du taux d'endettement maximal de 35 %</b><u>Lire l'article →</u></span></a>
     </div>
   </div>
 </section>
@@ -415,7 +417,7 @@ footer.pied .et{color:var(--jaune)}
       <svg class="toit" viewBox="0 0 200 120" fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 96 100 24l86 72"/><path d="M58 100v-20M142 100v-20"/></svg>
       <div>
         <h2>Parlons de votre projet, <span class="main" style="color:var(--noir);font-size:1.25em">on vous rappelle !</span></h2>
-        <p>Laissez-nous vos coordonnées : un courtier vous rappelle pour étudier votre dossier, gratuitement et sans engagement.</p>
+        <p>Laissez-nous vos coordonnées : un courtier vous rappelle pour étudier votre projet.</p>
         <div class="coord"><a href="tel:+33640114481">06 40 11 44 81</a><span>28 rue des Caves, 60250 Mouy</span></div>
       </div>
       <form data-maquette>
@@ -433,7 +435,7 @@ footer.pied .et{color:var(--jaune)}
 <footer class="pied">
   <div class="wrap">
     <div><img src="assets/img/logo.png" alt="MCA Immo"><p>Votre courtier en prêt immobilier à Mouy, dans l'Oise.</p><p style="margin-top:.5rem"><span class="et">★★★★★</span> 267 avis</p></div>
-    <div><h4>À propos</h4><ul><li><a href="#taux">Taux du mois</a></li><li><a href="#cabinet">Qui sommes-nous</a></li><li><a href="#rejoindre">Rejoignez-nous</a></li><li><a href="#">Actualités</a></li></ul></div>
+    <div><h4>À propos</h4><ul><li><a href="#taux">Taux du mois</a></li><li><a href="#cabinet">Qui sommes-nous</a></li><li><a href="#avis">Témoignages</a></li><li><a href="#">Actualités</a></li></ul></div>
     <div><h4>Nos services</h4><ul><li><a href="#">Crédit immobilier</a></li><li><a href="#">Rachat de crédits</a></li><li><a href="#">Recherche de biens</a></li><li><a href="#">Défiscalisation</a></li></ul></div>
   </div>
 </footer>
@@ -456,7 +458,7 @@ footer.pied .et{color:var(--jaune)}
 })();
 /* secteur : la ville est-elle couverte ? */
 (function () {
-  var km = { 'mouy': 0, 'clermont': 10, 'creil': 15, 'beauvais': 25, 'liancourt': 8, 'compiegne': 45, 'nogent-sur-oise': 16, 'chambly': 30, 'saint-maximin': 20, 'laigneville': 12, 'beaumont-sur-oise': 35, 'saint-just-en-chaussee': 30 };
+  var km = { 'mouy': 0, 'clermont': 10, 'clermont-de-l\'oise': 10, 'creil': 15, 'beauvais': 25 };
   var norm = function (s) { return s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').trim().replace(/\s+/g, '-'); };
   var f = document.getElementById('cherche'), r = document.getElementById('reponse');
   f.addEventListener('submit', function () {
@@ -464,8 +466,8 @@ footer.pied .et{color:var(--jaune)}
     var d = km[norm(v)];
     r.className = 'reponse ok';
     r.textContent = d === 0 ? 'Vous êtes à Mouy : notre cabinet est à deux pas !'
-      : d !== undefined ? v + ', à environ ' + d + ' km du cabinet : nous vous recevons à Mouy ou nous échangeons à distance.'
-      : 'Nous accompagnons les particuliers dans tout le département de l\'Oise : appelez-nous au 06 40 11 44 81.';
+      : d !== undefined ? v + ', à environ ' + d + ' km du cabinet : nous vous recevons à Mouy, sur rendez-vous.'
+      : 'Nous vous accompagnons à ' + v + ' et dans tout le département de l\'Oise : appelez-nous au 06 40 11 44 81.';
   });
 })();
 /* question « votre projet » : préremplit le simulateur */
