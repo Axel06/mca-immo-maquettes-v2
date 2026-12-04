@@ -15,6 +15,7 @@
 :root{--navy:#0a2c4e;--noir:#111;--gris:#555b61;--jaune:#ffb600;--ocre:#a86f00;--ciel:#a9d3e6;--rose:#f3bfae;--lilas:#c9c2e8;--miel:#ffd27a;--sauge:#cfe3c6;--creme:#fbf7ef;--ligne:#ece6da;--main:'Just Another Hand',cursive}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
+[id]{scroll-margin-top:110px}
 body{font-family:'DM Sans',system-ui,sans-serif;background:#fff;color:var(--noir);line-height:1.55;font-size:17px;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 img{display:block;max-width:100%}
 a{color:inherit}
@@ -77,16 +78,14 @@ h1,h2,h3{font-weight:700;line-height:1.08;letter-spacing:-.025em}
 .services-p{display:grid;grid-template-columns:repeat(4,1fr)}
 .services-p button{all:unset;box-sizing:border-box;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:.45rem;padding:.6rem 1.2rem 1rem;border-radius:16px;transition:background .25s}
 .services-p button+button{border-left:1px dashed #e6cf98}
-.services-p button:hover{background:#fff}
+@media(hover:hover){.services-p button:hover{background:#fff}}
 .services-p button:focus-visible{outline:3px solid var(--ocre);outline-offset:2px}
 .pico{width:54px;height:54px;border-radius:50%;background:#fff;display:grid;place-items:center;color:var(--ocre);box-shadow:0 6px 14px -8px rgba(120,90,20,.5);transition:background .25s,color .25s}
 .pico svg{width:24px;height:24px}
-.services-p button:hover .pico{background:#ffe3a1}
+
 .services-p b{font-size:1.15rem;letter-spacing:-.02em;margin-top:.2rem}
 .services-p small{font-size:.87rem;color:var(--gris);line-height:1.45;max-width:26ch}
 .services-p u{font-size:.88rem;font-weight:700;color:var(--ocre);text-underline-offset:3px;margin-top:.2rem}
-.services-p button[aria-pressed=true]{background:#fff}
-.services-p button[aria-pressed=true] .pico{background:var(--ocre);color:#fff}
 .simu .projet-choisi{display:inline-block;margin-bottom:.8rem;font-size:.9rem;font-weight:700;background:#fff;border-radius:999px;padding:.3rem .8rem}
 .simu .projet-choisi:empty{display:none}
 
@@ -485,12 +484,15 @@ footer.pied .et{color:var(--jaune)}
   boutons.forEach(function (b) {
     b.addEventListener('click', function () {
       var v = b.getAttribute('data-preset').split(',');
-      boutons.forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
       var m = bloc.querySelector('[name=montant]'), d = bloc.querySelector('[name=duree]');
       m.value = v[0]; d.value = v[1];
       m.dispatchEvent(new Event('input'));
       etiquette.textContent = 'Votre projet : ' + v[2];
-      document.getElementById('simulation').scrollIntoView({ behavior: 'smooth' });
+      b.blur();
+      var cible = document.querySelector('#simulation .simu');
+      cible.classList.add('in');
+      var y = cible.getBoundingClientRect().top + window.pageYOffset - 140;
+      window.scrollTo({ top: y, behavior: 'smooth' });
     });
   });
 })();
