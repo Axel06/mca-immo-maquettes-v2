@@ -70,16 +70,22 @@ h1,h2,h3{font-weight:700;line-height:1.08;letter-spacing:-.025em}
 .hero p{font-size:1.1rem;max-width:40ch;margin-bottom:2rem}
 .hero p b{font-weight:700}
 
-/* question projet */
-.projets{position:relative;z-index:3;margin-top:-80px}
-.boite-projet{background:#fff;border-radius:18px;box-shadow:0 30px 60px -30px rgba(0,0,0,.35);padding:1.6rem 2rem;display:flex;align-items:center;gap:2rem;flex-wrap:wrap}
-.boite-projet .question{font-size:clamp(2.4rem,3.6vw,3.2rem);flex:none}
-.pastilles{display:flex;flex-wrap:wrap;gap:.7rem;flex:1;justify-content:flex-end}
-.pastilles button{display:inline-flex;align-items:center;gap:.55rem;font:inherit;font-weight:700;font-size:1.05rem;padding:.95rem 1.4rem;border-radius:999px;border:2px solid var(--noir);background:#fff;color:var(--noir);cursor:pointer;transition:background .2s,color .2s,transform .2s}
-.pastilles button svg{width:20px;height:20px}
-.pastilles button:nth-child(1):hover{background:var(--ciel)}.pastilles button:nth-child(2):hover{background:var(--rose)}.pastilles button:nth-child(3):hover{background:var(--lilas)}.pastilles button:nth-child(4):hover{background:var(--miel)}
-.pastilles button:hover{transform:translateY(-3px)}
-.pastilles button[aria-pressed=true]{background:var(--noir);color:#fff}
+/* bandeau jaune : votre projet */
+.projets{position:relative;z-index:3;margin-top:-90px}
+.bande-projet{background:#ffc94a;border-radius:22px;box-shadow:0 30px 60px -30px rgba(0,0,0,.35);padding:2rem 2.2rem;display:grid;grid-template-columns:.7fr 1.6fr;gap:2rem;align-items:center}
+.bande-projet .question{font-size:clamp(2.8rem,4.2vw,3.8rem);color:var(--noir);line-height:.85}
+.bande-projet .sous{font-weight:600;margin-top:.6rem}
+.services-p{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
+.services-p button{all:unset;box-sizing:border-box;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:1rem;background:#fff;border-radius:14px;padding:1rem 1.1rem;transition:transform .2s,box-shadow .2s}
+.services-p button:hover{transform:translateY(-3px);box-shadow:0 16px 30px -18px rgba(0,0,0,.45)}
+.services-p button:focus-visible{outline:3px solid var(--noir);outline-offset:3px}
+.services-p b{display:block;font-size:1.15rem;letter-spacing:-.02em}
+.services-p small{display:block;font-size:.86rem;color:var(--gris);line-height:1.4;margin-top:.15rem}
+.services-p i{flex:none;display:grid;place-items:center;width:44px;height:32px;border-radius:999px;background:var(--noir);color:#fff}
+.services-p i svg{width:17px;height:17px}
+.services-p button[aria-pressed=true]{background:var(--noir)}
+.services-p button[aria-pressed=true] b,.services-p button[aria-pressed=true] small{color:#fff}
+.services-p button[aria-pressed=true] i{background:var(--jaune);color:var(--noir)}
 .simu .projet-choisi{display:inline-block;margin-bottom:.8rem;font-size:.9rem;font-weight:700;background:#fff;border-radius:999px;padding:.3rem .8rem}
 .simu .projet-choisi:empty{display:none}
 
@@ -214,8 +220,7 @@ footer.pied .et{color:var(--jaune)}
   .hero .texte{padding:2rem 0 0;max-width:none}
   .hero{margin-top:-90px;padding-top:0}
   .projets{margin-top:2rem}
-  .boite-projet{flex-direction:column;align-items:flex-start;gap:1rem}
-  .pastilles{justify-content:flex-start}
+  .bande-projet{grid-template-columns:1fr;gap:1.2rem}
   .simu,.pourvous .grille,.local .grille,.contact .boite{grid-template-columns:1fr}
   .bandeau-chiffres{grid-template-columns:1fr;margin-top:2rem}
   .rejoindre .grille,.actus .liste{grid-template-columns:1fr}
@@ -227,8 +232,8 @@ footer.pied .et{color:var(--jaune)}
   .logo img{height:34px}
   .logo .devise{display:none}
   .hero .photo{height:340px;border-bottom-left-radius:140px}
-  .boite-projet{padding:1.3rem}
-  .pastilles button{padding:.75rem 1.1rem;font-size:.97rem}
+  .bande-projet{padding:1.4rem 1.2rem;border-radius:18px}
+  .services-p{grid-template-columns:1fr}
   section{padding:4.2rem 0}
   .rail{gap:2rem}
   .simu .gauche,.simu .droite{padding:1.7rem 1.4rem}
@@ -280,13 +285,13 @@ footer.pied .et{color:var(--jaune)}
 
 <div class="projets">
   <div class="wrap">
-    <div class="boite-projet reveal">
-      <p class="question main">Quel est votre projet ?</p>
-      <div class="pastilles">
-        <button type="button" data-preset="220000,25,Acheter"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/></svg>Acheter</button>
-        <button type="button" data-preset="120000,15,Renégocier"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h13l-3-3M20 17H7l3 3"/></svg>Renégocier</button>
-        <button type="button" data-preset="250000,25,Trouver un bien"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>Trouver un bien</button>
-        <button type="button" data-preset="150000,20,Investir"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg>Investir</button>
+    <div class="bande-projet reveal">
+      <div class="gauche-p"><p class="question main">Quel est votre projet ?</p><p class="sous">Choisissez, nous estimons votre mensualité.</p></div>
+      <div class="services-p">
+        <button type="button" data-preset="220000,25,Crédit immobilier"><span><b>Crédit immobilier</b><small>Un premier achat ? Un investissement locatif ? Nous trouvons la meilleure solution de financement.</small></span><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></button>
+        <button type="button" data-preset="120000,15,Rachat de crédits"><span><b>Rachat de crédits</b><small>Vous avez acheté il y a quelques années et souhaitez profiter de la baisse des taux ?</small></span><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></button>
+        <button type="button" data-preset="250000,25,Recherche de biens"><span><b>Recherche de biens</b><small>Achat ou location : notre équipe vous aide à trouver le bien idéal.</small></span><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></button>
+        <button type="button" data-preset="150000,20,Défiscalisation"><span><b>Défiscalisation</b><small>Une expertise en défiscalisation immobilière, en plus du prêt immobilier.</small></span><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></button>
       </div>
     </div>
   </div>
